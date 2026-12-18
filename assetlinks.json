@@ -7,8 +7,7 @@
       "namespace": "android_app",
       "package_name": "io.github.deslandes1.twa",
       "sha256_cert_fingerprints": [
-        "14:A1:81:4A:E8:43:77:B6:2F:3D:D4:68:CC:12:6F:9C:5B:65:7B:21:5F:9B:CE:17:C1:1C:3B:05:62:28:95:E3",
-        "REPLACE_WITH_GOOGLE_PLAY_SHA256"
+        "14:A1:81:4A:E8:43:77:B6:2F:3D:D4:68:CC:12:6F:9C:5B:65:7B:21:5F:9B:CE:17:C1:1C:3B:05:62:28:95:E3"
       ]
     }
   }
